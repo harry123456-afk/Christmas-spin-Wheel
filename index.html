@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Christmas Friend Spin Wheel</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>🎄 Christmas Friend Picker</h1>
+
+    <div class="wheel-wrap">
+      <canvas id="wheel" width="500" height="500"></canvas>
+      <div id="pointer">▼</div>
+    </div>
+
+    <div class="controls">
+      <button id="spinBtn">SPIN</button>
+      <div id="result"></div>
+    </div>
+
+    <div class="legend">
+      <p>Data source: <span id="sheetUrl"></span></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
